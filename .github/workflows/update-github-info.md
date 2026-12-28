@@ -42,7 +42,7 @@ On each scheduled or manually requested run:
 4. Update only `site/content/github-info.md` with short, practical summaries
    and links to the official sources. Preserve useful existing content and
    follow Mona's notes.
-5. Use the `create-pull-request` safe output to propose the changes for Mona
+5. rely on `safe-outputs` with `create-pull-request` to propose the changes for Mona
    to review. Summarize the changes and their sources in the pull request.
    Do not write directly to the main branch or merge the pull request.
 
